@@ -73,6 +73,16 @@ def column_analysis(df):
         else:
             print("\nAverage/Min/Max only available for numeric columns.")
 
+def search_employee(df):
+    name = input("Enter employee name: ").strip()
+
+    result = df[df["Name"].str.lower() == name.lower()]
+
+    if result.empty:
+        print(f"\nNo employee found with the name '{name}'.")
+    else:
+        print("\nEmployee Found:")
+        print(result)
 
 def filtering(df):
     print("\nFiltering Options")
@@ -143,7 +153,8 @@ def main():
         print("1. Column Analysis")
         print("2. Filtering")
         print("3. Sorting")
-        print("4. Exit")
+        print("4. Search Employee (by name)")
+        print("5. Exit")
 
         choice = input("Enter choice: ")
 
@@ -157,12 +168,14 @@ def main():
             sorting(df)
 
         elif choice == "4":
+            search_employee(df)
+
+        elif choice == "5":
             print("Thank you for using Dataset Explorer.")
             break
 
         else:
             print("Invalid choice.")
-
 
 if __name__ == "__main__":
     main()
