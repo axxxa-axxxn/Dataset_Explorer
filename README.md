@@ -32,7 +32,8 @@ A beginner-friendly Python project built with **Pandas** that loads and explores
   - Age
   - Salary
 - Save filtered dataset as `filtered.csv`
-
+- Search Employee (by name)
+  - Enter employee name:
 ---
 
 ## Folder Structure
@@ -65,6 +66,20 @@ pip install -r requirements.txt
 python main.py
 ```
 
+---
+
+## Output
+## ============================================================
+## DATASET EXPLORER MENU
+## ============================================================
+1. Column Analysis
+2. Filtering
+3. Sorting
+4. Search Employee
+5. Exit
+
+Enter choice:
+------------------------
 ---
 
 ## Technologies
